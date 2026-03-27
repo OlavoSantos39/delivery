@@ -1,0 +1,26 @@
+footer {
+    background-color: #ffcf5e;
+}
+
+#footer_itens {
+    display: flex;
+    justify-content: space-between;
+    padding: 0px 8% 24px 8%;
+    align-items: center;
+}
+
+#copyright {
+    color: #1d1d1d;
+    font-weight: 500;
+}
+
+#footer a {
+    background-color: beige;
+}
+
+@media screen and (max-width: 600px) {
+    #footer_itens {
+        flex-direction: column;
+        gap: 20px;
+    }
+}

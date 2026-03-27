@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Olavo Delivery</title>
+    <link rel="stylesheet" href="styles/header.css">
+    <link rel="stylesheet" href="styles/home.css">
+    <link rel="stylesheet" href="styles/style.css">
+    <link rel="stylesheet" href="styles/menu.css">
+    <link rel="stylesheet" href="styles/testimonials.css">
+    <link rel="stylesheet" href="styles/footer.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.min.js"
+        integrity="sha512-v2CJ7UaYy4JwqLDIrZUI/4hqeoQieOmAZNXBeQyjo21dadnwR+8ZaIJVT8EE2iyI61OV8e6M8PP2/4hpQINQ/g=="
+        crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+</head>
+
+<body>
+    <header>
+        <nav id="navbar">
+            <i class="fa-solid fa-burger" id="nav_logo">Olavo Delivery</i>
+            <ul id="nav_list">
+                <li class="nav-item active">
+                    <a href="#home">Inicio</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#menu">Cardápio</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#testimonials">Avaliações</a>
+                </li>
+            </ul>
+            <button class="btn-default">
+                Peça aqui
+            </button>
+            <button id="mobile_btn">
+                <i class="fa-solid fa-bars"></i>
+            </button>
+        </nav>
+        <div id="mobile_menu">
+            <ul id="mobile_nav_list">
+                <li class="nav-item">
+                    <a href="#home">Inicio</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#menu">Cardápio</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#testimonials">Avaliações</a>
+                </li>
+            </ul>
+            <button class="btn-default">
+                Peça aqui
+            </button>
+        </div>
+    </header>
+    <main id="content">
+        <section id="home">
+            <div class="shape"></div>
+            <div id="cta">
+                <h1 class="title">
+                    A comida caseira vai até
+                    <span>você</span>
+                </h1>
+                <p class="description">
+                    Comidas e lanches com sabor de amor!
+                </p>
+                <div id="cta_buttons">
+                    <a href="#" class="btn-default">
+                        Ver cardápio
+                    </a>
+                    <a href="tel:+5586994440143" id="phone_button">
+                        <button class="btn-default">
+                            <i class="fa-solid fa-phone"></i>
+
+                        </button>
+                        (86)994440143
+                    </a>
+                </div>
+                <div class="social-media-buttons">
+                    <a href="">
+                        <i class="fa-brands fa-whatsapp"></i>
+                    </a>
+                    <a href="">
+                        <i class="fa-brands fa-instagram"></i>
+                    </a>
+                    <a href="">
+                        <i class="fa-brands fa-facebook"></i>
+                    </a>
+                </div>
+            </div>
+            <div id="banner">
+                <img src="imagens/comdas-tipicas.avif" alt="">
+            </div>
+        </section>
+        <section id="menu">
+            <h2 class="section-title">Cardápio</h2>
+            <h3 class="section-subtitle">Nossos pratos especiais</h3>
+            <div id="dishes">
+                <div class="dish">
+                    <div class="dish-heart">
+                        <i class="fa-solid fa-heart"></i>
+                    </div>
+
+                    <img src="imagens/panelada.jpeg" class="dish-image" alt="">
+                    <h3 class="dish-title">PANELADA</h3>
+                    <span class="dish-description">
+                        Porção de Panelada para 2 pessoas <br>
+                        acompanha 2 porções de arroz
+                    </span>
+                    <div class="dish-rate">
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <span>(1000+)</span>
+                        <div class="dish-price">
+                            <h4>50,00</h4>
+                        </div>
+                        <button class="btn-default">
+                            <i class="fa-solid fa-basket-shopping"></i>
+                        </button>
+                    </div>
+                </div>
+                <div class="dish">
+                    <div class="dish-heart">
+                        <i class="fa-solid fa-heart"></i>
+                    </div>
+
+                    <img src="imagens/sarapatel.jpeg" width="259" height="194" class="dish-image" alt="">
+                    <h3 class="dish-title">SARAPATEL</h3>
+                    <span class="dish-description">
+                        Porção de Sarapatel para 2 pessoas <br>
+                        acompanha 2 porções de arroz e <br> e vinagrete
+                    </span>
+                    <div class="dish-rate">
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <span>(2000+)</span>
+                        <div class="dish-price">
+                            <h4>R$=55,00</h4>
+                        </div>
+                        <button class="btn-default">
+                            <i class="fa-solid fa-basket-shopping"></i>
+                        </button>
+                    </div>
+                </div>
+                <div class="dish">
+                    <div class="dish-heart">
+                        <i class="fa-solid fa-heart"></i>
+                    </div>
+
+                    <img src="imagens/Mão de vaca.jpeg" width="259" height="194" class="dish-image" alt="">
+                    <h3 class="dish-title">MÃO DE VACA</h3>
+                    <span class="dish-description">
+                        Porção de mão de vaca para 2 pessoas <br>
+                        acompanha 2 porções de arroz e <br> salada
+                    </span>
+                    <div class="dish-rate">
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <span>(3000+)</span>
+                        <div class="dish-price">
+                            <h4>R$=45,00</h4>
+                        </div>
+                        <button class="btn-default">
+                            <i class="fa-solid fa-basket-shopping"></i>
+                        </button>
+                    </div>
+                </div>
+                <div class="dish">
+                    <div class="dish-heart">
+                        <i class="fa-solid fa-heart"></i>
+                    </div>
+
+                    <img src="imagens/carne de sol.jpeg" width="259" height="194" class="dish-image" alt="">
+                    <h3 class="dish-title">CARNE DE SOL</h3>
+                    <span class="dish-description">
+                        Porção de carne de sol para 2 pessoas <br>
+                        acompanha 2 porções de arroz e <br> uma porção de feijão
+                    </span>
+                    <div class="dish-rate">
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <span>(5000+)</span>
+                        <div class="dish-price">
+                            <h4>R$=75,00</h4>
+                        </div>
+                        <button class="btn-default">
+                            <i class="fa-solid fa-basket-shopping"></i>
+                        </button>
+                    </div>
+        </section>
+        <section id="testemonials">
+            <img src="imagens/chef.png" id="testimonial_chef" alt="">
+            <div id="testemonials_content">
+                <h2 class="section-title">
+                    Avaliações
+                </h2>
+                <h3 class="section-subtitle">
+                    Avaliações dos clientes
+                </h3>
+                <div id="feedbacks">
+                        <div class="feedback">
+                            <img src="imagens/WIN_20260102_07_40_36_Pro.jpg" width="92px" height="92px" 
+                            class="feedback-avatar" alt="">
+                            <div class="feedback-content">
+                                <p>
+                                    Matuzalem Rocha
+                                    <span>
+                                        <i class="fa-solid fa-star"></i>
+                                        <i class="fa-solid fa-star"></i>
+                                        <i class="fa-solid fa-star"></i>
+                                        <i class="fa-solid fa-star"></i>
+                                        <i class="fa-solid fa-star"></i>
+                                    </span>
+                                </p>
+                                <p>Simplesmente a melhor comida que ja pedi em deliverys</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="feedback">
+                        <img src="imagens/Jill.png" width="92px" height="92px" class="feedback-avatar">
+                        <div class="feedback-content">
+                            <p>
+                                Fã da Jill
+                                <span>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                </span>
+                            </p>
+                            <p>Comida maravilhosa.Parabéns pelo exelente trabalho!!</p>
+                        </div>
+                    </div>
+                    <button class="btn-default">
+                        Ver mais avaliações
+                    </button>
+                </div>
+            </div>
+        </section>
+    </main>
+    <footer>
+        <img src="imagens/wave.svg" alt="">
+        <div id="footer_itens">
+            <span id="copyright">
+                &copy2026 Olavo Santos
+            </span>
+            <div class="social-media-buttons">
+            <a href="">
+                <i class="fa-brands fa-whatsapp"></i>
+            </a>
+            <a href="">
+                <i class="fa-brands fa-instagram"></i>
+            </a>
+            <a href="">
+                <i class="fa-brands fa-facebook"></i>
+            </a>
+        </div>
+    </div>
+    </footer>
+    <script src="javascript/script.js"></script>
+</body>
+
+</html>
